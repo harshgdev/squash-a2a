@@ -1,0 +1,45 @@
+{
+  "venvPath": ".",
+  "executionEnvironments": [
+    {
+      "root": "host_agent",
+      "pythonVersion": "3.12",
+      "pythonPlatform": "Linux",
+      "venv": "host_agent/.venv",
+      "extraPaths": [
+        "host_agent",
+        "host_agent/.venv/lib/python3.12/site-packages"
+      ]
+    },
+    {
+      "root": "kyle_agent",
+      "pythonVersion": "3.12",
+      "pythonPlatform": "Linux",
+      "venv": "kyle_agent/.venv",
+      "extraPaths": [
+        "kyle_agent",
+        "kyle_agent/.venv/lib/python3.12/site-packages"
+      ]
+    },
+    {
+      "root": "mike_agent",
+      "pythonVersion": "3.12",
+      "pythonPlatform": "Linux",
+      "venv": "mike_agent/.venv",
+      "extraPaths": [
+        "mike_agent",
+        "mike_agent/.venv/lib/python3.12/site-packages"
+      ]
+    },
+    {
+      "root": "neel_agent",
+      "pythonVersion": "3.12",
+      "pythonPlatform": "Linux",
+      "venv": "neel_agent/.venv",
+      "extraPaths": [
+        "neel_agent",
+        "neel_agent/.venv/lib/python3.12/site-packages"
+      ]
+    }
+  ]
+}

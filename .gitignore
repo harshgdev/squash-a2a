@@ -1,0 +1,11 @@
+host_agent/.venv
+kyle_agent/.venv
+mike_agent/.venv
+neel_agent/.venv
+
+host_agent/host/__pycache__/
+kyle_agent/__pycache__/
+mike_agent/__pycache__/
+neel_agent/__pycache__/
+
+.env
